@@ -36,7 +36,7 @@ Run the app
 streamlit run app.py
 
 
-Open in your browser at http://localhost:8501
+Open in your browser at http://localhost:8501/
 
 📁 Project Structure
 ipl-premium-dashboard/
